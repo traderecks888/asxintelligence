@@ -1,8 +1,8 @@
 {
-  "generated_at_utc": "2026-12-10T16:13:41+00:00",
-  "generated_at_perth": "2026-12-11T00:13:41+08:00",
-  "generated_at_local": "2026-12-10T16:13:41",
-  "rows": 2169,
+  "generated_at_utc": "2026-12-14T23:08:54+00:00",
+  "generated_at_perth": "2026-12-15T07:08:54+08:00",
+  "generated_at_local": "2026-12-14T23:08:54",
+  "rows": 2308,
   "columns": 157,
   "benchmark": "^AXJO",
   "history_period": "1y",
@@ -11,18 +11,18 @@
     "mode": "public",
     "universe": {
       "source": "https://raw.githubusercontent.com/traderecks999/data/refs/heads/main/asx/universe_latest.json",
-      "asOfUtc": "2026-12-07T07:59:39Z",
-      "rows": 2539
+      "asOfUtc": "2026-12-14T13:57:57Z",
+      "rows": 2551
     },
     "prices": {
       "source": "https://raw.githubusercontent.com/traderecks999/data/refs/heads/main/asx/prices_latest.json",
-      "asOfUtc": "2026-12-09T19:09:44Z",
-      "rows": 2539
+      "asOfUtc": "2026-12-14T17:06:19Z",
+      "rows": 2551
     },
     "fundamentals": {
       "source": "https://raw.githubusercontent.com/traderecks999/data/refs/heads/main/asx/fundamentals_latest.json",
-      "asOfUtc": "2026-12-06T11:46:05Z",
-      "rows": 2537
+      "asOfUtc": "2026-12-13T11:47:04Z",
+      "rows": 2539
     }
   },
   "files": {

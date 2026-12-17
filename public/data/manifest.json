@@ -1,8 +1,8 @@
 {
-  "generated_at_utc": "2026-12-16T01:32:10+00:00",
-  "generated_at_perth": "2026-12-16T09:32:10+08:00",
-  "generated_at_local": "2026-12-16T01:32:10",
-  "rows": 2192,
+  "generated_at_utc": "2026-12-17T11:56:11+00:00",
+  "generated_at_perth": "2026-12-17T19:56:11+08:00",
+  "generated_at_local": "2026-12-17T11:56:11",
+  "rows": 2311,
   "columns": 157,
   "benchmark": "^AXJO",
   "history_period": "1y",
@@ -16,7 +16,7 @@
     },
     "prices": {
       "source": "https://raw.githubusercontent.com/traderecks999/data/refs/heads/main/asx/prices_latest.json",
-      "asOfUtc": "2026-12-15T21:27:44Z",
+      "asOfUtc": "2026-12-17T08:15:24Z",
       "rows": 2551
     },
     "fundamentals": {
